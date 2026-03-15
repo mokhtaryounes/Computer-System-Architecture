@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{
+    font-family: "Oswald", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    list-style: none;
+}
+
+/* --------- Container --------- */
+.container{
+    background: linear-gradient(135deg , #0f1729 , #1e293b , #111827);
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* --------- Header --------- */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+    flex-wrap: wrap;
+}
+
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: clamp(18px, 2vw, 28px);
+}
+
+ul li{
+    display: inline-block;
+    list-style: none;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: clamp(14px, 1.5vw, 18px);
+}
+
+/* --------- Content --------- */
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.content .text{
+    flex: 1 1 400px;
+    color: white;
+}
+
+.content .text h2{
+    font-size: clamp(28px, 4vw, 40px);
+    text-transform: uppercase;
+}
+
+.content .text p{
+    font-size: clamp(14px, 1.5vw, 18px);
+    margin: 20px 0;
+}
+
+.content .text a{
+    text-decoration: none;
+    background:white ;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: clamp(14px, 1.2vw, 16px);
+}
+
+.content .image{
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content .image img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* --------- Icons --------- */
+.icons{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.icons a , .icons a i{
+    text-decoration: none;
+}
+
+.icons a i{
+    width: 40px;
+    background: white;
+    padding: 8px 15px;
+    border-radius:20px ;
+    transition: 0.5s;
+    cursor: pointer;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons i:hover{
+    transform: scale(1.5);
+    background: rgb(5, 74, 234);
+    color:black;
+}
+
+/* --------- Media Queries --------- */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .content{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content .text, .content .image{
+        flex: 1 1 100%;
+    }
+
+    header{
+        justify-content: center;
+        gap: 20px;
+    }
+
+    ul li{
+        display: inline-block;
+        margin: 0 5px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .content .text h2{
+        font-size: clamp(22px, 5vw, 28px);
+    }
+
+    .content .text p{
+        font-size: clamp(12px, 2.5vw, 16px);
+    }
+
+    .content .image img{
+        max-width: 90%;
+    }
+
+    ul li a{
+        font-size: clamp(12px, 3vw, 16px);
+    }
+}
